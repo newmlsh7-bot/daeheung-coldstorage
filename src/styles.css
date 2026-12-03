@@ -303,9 +303,6 @@ section { padding: 88px 0; }
 .rl-in i + i { color: var(--blue); }
 .nav .nav-contact .rl-in i + i { color: #8ec2ff; }
 
-/* Magnetic */
-.mag { will-change: transform; }
-.mag-label { display: inline-flex; align-items: center; gap: 8px; will-change: transform; }
 
 /* Loading > Success */
 .sb-wrap { display: flex; justify-content: center; }

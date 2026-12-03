@@ -124,7 +124,6 @@ src/
 | --- | --- | --- |
 | Word Roll | 첫 화면 제목 '현장에/용도에/품목에' | `motion/WordRoll.jsx` |
 | Roll Links | 상단 메뉴 마우스오버 | `motion/RollLink.jsx` |
-| Magnetic Button | 첫 화면 버튼 (마우스 환경만) | `motion/useMagnetic.js` |
 | Loading > Success | 견적 문의 보내기 버튼 | `motion/SubmitButton.jsx` |
 | 스크롤 등장 (자체 구현) | 섹션 제목, 카드, 문의 영역 | `motion/useReveal.js` |
 

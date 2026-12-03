@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="container">
         <p><strong>{SITE.name}</strong></p>
-        <p>전남 저온저장고 시공 상담</p>
+        <p>광주 전남 저온저장고 시공 상담</p>
         {SITE.address && <p>{SITE.address}</p>}
         {SITE.phone && <p>전화 {SITE.phone}</p>}
       </div>

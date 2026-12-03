@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { CASES } from '../data/cases.js';
 import WordRoll from '../motion/WordRoll.jsx';
-import useMagnetic from '../motion/useMagnetic.js';
 
 const SLIDES = CASES.filter(({ photo }) => photo);
 const SLIDE_DURATION = 6000;
@@ -9,8 +8,6 @@ const ROLL_WORDS = ['현장에', '용도에', '품목에'];
 
 export default function Hero() {
   const [active, setActive] = useState(0);
-  const primaryRef = useMagnetic();
-  const secondaryRef = useMagnetic();
 
   // 버튼 없이 자동 전환. 탭이 안 보이는 동안은 멈춤.
   useEffect(() => {
@@ -57,12 +54,12 @@ export default function Hero() {
       <div className="container hero-grid">
         <div className="hero-text">
           <h1>
-            <WordRoll words={ROLL_WORDS} interval={2.8} /> 맞춰 시공하는<br />전남 저온저장고
+            <WordRoll words={ROLL_WORDS} interval={2.8} /> 맞춰 시공하는<br />광주 전남 저온저장고
           </h1>
           <p>순천대흥냉동산업은 농산물과 식품을 보관하는 현장에 맞춰 냉장·냉동 저장고를 시공합니다.</p>
           <div className="hero-actions">
-            <a ref={primaryRef} className="btn btn-primary mag" href="#cases"><span className="mag-label">시공 사례 보기</span></a>
-            <a ref={secondaryRef} className="btn btn-outline mag" href="#contact"><span className="mag-label">견적 문의</span></a>
+            <a className="btn btn-primary" href="#cases">시공 사례 보기</a>
+            <a className="btn btn-outline" href="#contact">견적 문의</a>
           </div>
         </div>
       </div>
