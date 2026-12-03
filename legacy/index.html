@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>전남 저온저장고 시공 | 순천대흥냉동산업</title>
+  <meta name="description" content="순천대흥냉동산업은 전남 지역 저온저장고 시공을 상담합니다. 냉장·냉동 용도와 설치 현장에 맞춘 저온저장고 시공 사례를 확인하고 견적을 문의하세요.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="전남 저온저장고 시공, 순천대흥냉동산업">
+  <meta property="og:description" content="냉장·냉동 용도와 설치 현장에 맞춰 저온저장고 시공을 상담합니다. 구례·순천·고흥 시공 사례와 견적 문의 안내.">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="theme-color" content="#0f2240">
+  <style>
+    :root {
+      --navy: #0f2240;
+      --navy-2: #1a3358;
+      --blue: #3a6ea5;
+      --blue-light: #e8f0f9;
+      --text: #1d2733;
+      --muted: #5b6878;
+      --line: #d9e1ea;
+      --bg: #f5f7fa;
+      --white: #ffffff;
+      --radius: 12px;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--white);
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+    .container { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+    /* 상단 메뉴 */
+    .site-header {
+      position: sticky; top: 0; z-index: 50;
+      background: var(--navy); color: var(--white);
+      box-shadow: 0 2px 8px rgba(0,0,0,.15);
+    }
+    .site-header .container {
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: 64px; gap: 12px;
+    }
+    .brand { font-weight: 800; font-size: 1.15rem; text-decoration: none; letter-spacing: -.02em; white-space: nowrap; }
+    .nav { display: flex; gap: 4px; }
+    .nav a {
+      text-decoration: none; padding: 8px 12px; border-radius: 8px;
+      font-weight: 600; font-size: .95rem; color: #d6e2f0;
+    }
+    .nav a:hover, .nav a:focus-visible { background: var(--navy-2); color: var(--white); }
+
+    /* 버튼 */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 52px; padding: 0 24px; border-radius: 10px;
+      font-size: 1.02rem; font-weight: 700; text-decoration: none;
+      border: 2px solid transparent; cursor: pointer; font-family: inherit;
+    }
+    .btn-primary { background: var(--blue); color: var(--white); }
+    .btn-primary:hover { background: #2f5d8e; }
+    .btn-outline { background: transparent; color: var(--white); border-color: rgba(255,255,255,.7); }
+    .btn-outline:hover { background: rgba(255,255,255,.1); }
+    .btn-light { background: var(--white); color: var(--navy); border-color: var(--line); }
+    .btn-light:hover { border-color: var(--blue); }
+    .btn-block { width: 100%; }
+
+    /* 첫 화면 */
+    .hero {
+      background: linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 100%);
+      color: var(--white); padding: 72px 0 80px;
+    }
+    .hero h1 {
+      margin: 0 0 16px; font-size: clamp(1.8rem, 5vw, 2.8rem);
+      line-height: 1.3; letter-spacing: -.03em;
+    }
+    .hero p { margin: 0 0 32px; font-size: 1.1rem; color: #d6e2f0; max-width: 560px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    /* 섹션 공통 */
+    section { padding: 72px 0; }
+    .section-alt { background: var(--bg); }
+    .section-title { margin: 0 0 8px; font-size: clamp(1.5rem, 3.5vw, 2rem); color: var(--navy); letter-spacing: -.02em; }
+    .section-lead { margin: 0 0 36px; color: var(--muted); }
+
+    /* 시공 안내 */
+    .service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .service-item {
+      background: var(--white); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 24px;
+    }
+    .service-item h3 { margin: 0 0 8px; font-size: 1.12rem; color: var(--navy); }
+    .service-item p { margin: 0; color: var(--muted); font-size: .98rem; }
+    .service-icon {
+      width: 44px; height: 44px; border-radius: 10px; background: var(--blue-light);
+      color: var(--blue); display: grid; place-items: center; margin-bottom: 14px;
+    }
+    .notice {
+      margin-top: 24px; padding: 16px 20px; border-left: 4px solid var(--blue);
+      background: var(--blue-light); border-radius: 0 8px 8px 0; font-size: .97rem;
+    }
+    .notice p { margin: 0; }
+    .notice p + p { margin-top: 6px; }
+
+    /* 시공 사례 */
+    .case-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .case-card {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .case-photo {
+      aspect-ratio: 4 / 3; background: #eef2f6;
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      border-bottom: 1px solid var(--line); color: #8a97a6; font-size: .92rem;
+    }
+    .case-photo.is-empty {
+      background-image: repeating-linear-gradient(45deg, #eef2f6 0 12px, #e6ebf1 12px 24px);
+    }
+    .case-photo.is-empty span {
+      background: rgba(255,255,255,.85); padding: 6px 12px; border-radius: 6px;
+    }
+    .case-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .case-body { padding: 22px; display: flex; flex-direction: column; flex: 1; }
+    .case-tag {
+      align-self: flex-start; font-size: .82rem; font-weight: 700; color: var(--blue);
+      background: var(--blue-light); padding: 2px 10px; border-radius: 999px; margin-bottom: 10px;
+    }
+    .case-body h3 { margin: 0 0 14px; font-size: 1.2rem; color: var(--navy); }
+    .case-meta {
+      display: grid; grid-template-columns: auto 1fr; gap: 6px 14px;
+      margin: 0 0 18px; font-size: .96rem;
+    }
+    .case-meta dt { color: var(--muted); font-weight: 600; }
+    .case-meta dd { margin: 0; }
+    .case-link {
+      margin-top: auto; display: inline-flex; align-items: center; gap: 6px;
+      font-weight: 700; color: var(--blue); text-decoration: none; min-height: 44px;
+    }
+    .case-link:hover { text-decoration: underline; }
+
+    /* 견적 문의 */
+    .contact-wrap { display: grid; grid-template-columns: 1fr 1.3fr; gap: 32px; align-items: start; }
+    .contact-box {
+      background: var(--navy); color: var(--white); border-radius: var(--radius); padding: 28px;
+    }
+    .contact-box h3 { margin: 0 0 8px; font-size: 1.25rem; }
+    .contact-box p { margin: 0 0 20px; color: #d6e2f0; font-size: .97rem; }
+    .contact-actions { display: grid; gap: 12px; }
+    .contact-info { margin: 24px 0 0; padding: 20px 0 0; border-top: 1px solid rgba(255,255,255,.2); font-size: .95rem; }
+    .contact-info div + div { margin-top: 6px; }
+    .contact-info dt { display: inline; color: #a9bdd4; margin-right: 8px; }
+    .contact-info dd { display: inline; margin: 0; }
+
+    .inquiry-form {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px;
+    }
+    .inquiry-form h3 { margin: 0 0 4px; font-size: 1.2rem; color: var(--navy); }
+    .inquiry-form .form-lead { margin: 0 0 20px; font-size: .94rem; color: var(--muted); }
+    .field { margin-bottom: 16px; }
+    .field label, .field legend { display: block; font-weight: 700; margin-bottom: 6px; font-size: .97rem; padding: 0; }
+    .field fieldset { border: 0; margin: 0; padding: 0; }
+    .field input[type="text"], .field input[type="tel"], .field textarea, .field select {
+      width: 100%; min-height: 50px; padding: 10px 14px; font-size: 1rem; font-family: inherit;
+      border: 1px solid #b9c5d3; border-radius: 8px; background: var(--white); color: var(--text);
+    }
+    .field textarea { min-height: 110px; resize: vertical; }
+    .field input:focus, .field textarea:focus, .field select:focus { outline: 3px solid rgba(58,110,165,.3); border-color: var(--blue); }
+    .radio-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .radio-row label {
+      display: inline-flex; align-items: center; gap: 6px; font-weight: 500; margin: 0;
+      border: 1px solid #b9c5d3; border-radius: 8px; padding: 10px 14px; min-height: 48px; cursor: pointer;
+    }
+    .radio-row input { width: 18px; height: 18px; accent-color: var(--blue); }
+    .form-status { margin: 12px 0 0; font-size: .95rem; min-height: 1.4em; }
+    .form-status.error { color: #b42318; }
+    .form-status.ok { color: #1f6f43; font-weight: 700; }
+    .form-pending {
+      margin-top: 4px; padding: 16px; background: var(--bg); border-radius: 8px; font-size: .95rem;
+    }
+    .form-pending p { margin: 0 0 12px; }
+    .form-pending .btn-row { display: grid; gap: 10px; }
+
+    .site-footer { background: var(--navy); color: #a9bdd4; padding: 32px 0 40px; font-size: .92rem; }
+    .site-footer strong { color: var(--white); }
+    .site-footer p { margin: 4px 0; }
+
+    /* 모바일 하단 고정 문의 바 */
+    .mobile-cta {
+      display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: var(--white); border-top: 1px solid var(--line);
+      padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+      gap: 10px; box-shadow: 0 -4px 12px rgba(0,0,0,.08);
+    }
+    .mobile-cta .btn { flex: 1; min-height: 54px; padding: 0 12px; }
+
+    [hidden] { display: none !important; }
+
+    @media (max-width: 900px) {
+      .service-grid { grid-template-columns: 1fr 1fr; }
+      .case-grid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+      .contact-wrap { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      body { font-size: 17px; padding-bottom: 84px; }
+      .site-header .container { flex-direction: column; align-items: stretch; gap: 0; padding-top: 10px; }
+      .brand { text-align: center; }
+      .nav { justify-content: space-between; padding: 4px 0 6px; }
+      .nav a { flex: 1; text-align: center; padding: 8px 4px; font-size: .93rem; }
+      html { scroll-padding-top: 110px; }
+      .hero { padding: 48px 0 56px; }
+      .hero-actions .btn { flex: 1 1 100%; }
+      section { padding: 56px 0; }
+      .service-grid { grid-template-columns: 1fr; }
+      .mobile-cta { display: flex; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#top">순천대흥냉동산업</a>
+      <nav class="nav" aria-label="주요 메뉴">
+        <a href="#service">시공 안내</a>
+        <a href="#cases">시공 사례</a>
+        <a href="#contact">견적 문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 첫 화면 -->
+    <section class="hero">
+      <div class="container">
+        <h1>전남 저온저장고 시공,<br>순천대흥냉동산업</h1>
+        <p>냉장·냉동 용도와 설치 현장 조건에 맞춰 저온저장고 시공을 상담합니다.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">시공 사례 보기</a>
+          <a class="btn btn-outline" href="#contact">견적 문의</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 시공 안내 -->
+    <section id="service" class="section-alt">
+      <div class="container">
+        <h2 class="section-title">시공 안내</h2>
+        <p class="section-lead">농산물·식품 보관용 저온저장고를 현장 여건에 맞춰 시공합니다.</p>
+
+        <div class="service-grid">
+          <div class="service-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 10h16M9 6.5h2M9 14h2"/></svg>
+            </div>
+            <h3>저온저장고 설치</h3>
+            <p>기초 작업과 패널 조립, 냉동 장비·실외기 설치, 시운전까지 진행한 사례가 있습니다.</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 4v16M6 9l1.5 1.5M6 12h2"/></svg>
+            </div>
+            <h3>냉장·냉동 공간 분리</h3>
+            <p>한 저장고 안에서 냉동실과 냉장실을 나눠 용도별로 사용할 수 있도록 시공합니다.</p>
+          </div>
+          <div class="service-item">
+            <div class="service-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7M5 10v10h14V10M9 20v-6h6v6"/></svg>
+            </div>
+            <h3>선반·전기·지붕 작업</h3>
+            <p>현장 조건에 따라 선반 설치, 전기 배선과 농사용 전기 연결, 지붕 시공을 함께 진행한 사례가 있습니다.</p>
+          </div>
+        </div>
+
+        <div class="notice">
+          <p>작업 범위는 설치 현장 상황과 상담 내용에 따라 달라질 수 있습니다.</p>
+          <p>정부지원사업을 통한 저온저장고 시공 경험이 있습니다. 자세한 내용은 문의해 주세요.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 실제 시공 사례 -->
+    <section id="cases">
+      <div class="container">
+        <h2 class="section-title">실제 시공 사례</h2>
+        <p class="section-lead">전남 지역에서 진행한 저온저장고 시공 사례입니다. 자세한 사진과 과정은 카페 원문에서 확인하실 수 있습니다.</p>
+
+        <div class="case-grid">
+          <!--
+            사진 교체 방법: 아래 .case-photo 의 data-photo 속성에 실제 시공 사진 경로를 넣으세요.
+            예) data-photo="images/gurye-2022.jpg"  data-alt="구례 저온저장고 시공 현장"
+            비워 두면 '시공 사진 준비 중' 표시가 나옵니다.
+          -->
+          <article class="case-card">
+            <div class="case-photo" data-photo="" data-alt="전남 구례 저온저장고 시공 현장"></div>
+            <div class="case-body">
+              <span class="case-tag">냉동·냉장 분리</span>
+              <h3>전남 구례</h3>
+              <dl class="case-meta">
+                <dt>지역</dt><dd>전남 구례</dd>
+                <dt>평수</dt><dd>3평 (냉동 1평 · 냉장 2평)</dd>
+                <dt>시공연도</dt><dd>2022년</dd>
+                <dt>주요 작업</dt><dd>냉동·냉장 공간 분리, 옥상 실외기 설치, 선반, 배선, 시운전</dd>
+              </dl>
+              <a class="case-link" href="https://cafe.naver.com/ca-fe/cafes/22423001/articles/19180" target="_blank" rel="noopener">카페 시공 글 보기 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-photo" data-photo="" data-alt="전남 순천 해룡면 저온저장고 시공 현장"></div>
+            <div class="case-body">
+              <span class="case-tag">정부지원사업 시공</span>
+              <h3>전남 순천 해룡면</h3>
+              <dl class="case-meta">
+                <dt>지역</dt><dd>전남 순천 해룡면</dd>
+                <dt>평수</dt><dd>3평</dd>
+                <dt>시공연도</dt><dd>2022년</dd>
+                <dt>주요 작업</dt><dd>기초·패널 조립, 장비 설치, 농사용 전기 연결</dd>
+              </dl>
+              <a class="case-link" href="https://cafe.naver.com/ca-fe/cafes/22423001/articles/19181" target="_blank" rel="noopener">카페 시공 글 보기 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-photo" data-photo="" data-alt="전남 고흥군 점암 저온저장고 시공 현장"></div>
+            <div class="case-body">
+              <span class="case-tag">지붕 시공 포함</span>
+              <h3>전남 고흥군 점암</h3>
+              <dl class="case-meta">
+                <dt>지역</dt><dd>전남 고흥군 점암</dd>
+                <dt>평수</dt><dd>3평</dd>
+                <dt>시공연도</dt><dd>2022년</dd>
+                <dt>주요 작업</dt><dd>패널·냉동 장비 설치, 전기 배선, 선반, 지붕 시공</dd>
+              </dl>
+              <a class="case-link" href="https://cafe.naver.com/ca-fe/cafes/22423001/articles/19182" target="_blank" rel="noopener">카페 시공 글 보기 <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 견적 문의 -->
+    <section id="contact" class="section-alt">
+      <div class="container">
+        <h2 class="section-title">견적 문의</h2>
+        <p class="section-lead">설치 지역과 희망 평수, 냉장·냉동 용도를 알려주시면 상담이 빠릅니다.</p>
+
+        <div class="contact-wrap">
+          <div class="contact-box">
+            <h3>바로 문의하기</h3>
+            <p>전화 또는 네이버 카페로 편하게 문의해 주세요.</p>
+            <div class="contact-actions">
+              <a class="btn btn-primary btn-block js-phone-link" href="#" hidden>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+                전화 문의 <span class="js-phone-text"></span>
+              </a>
+              <a class="btn btn-light btn-block js-cafe-link" href="#" target="_blank" rel="noopener">카페에서 문의</a>
+            </div>
+            <dl class="contact-info js-contact-info" hidden>
+              <div class="js-address-row" hidden><dt>주소</dt><dd class="js-address"></dd></div>
+              <div class="js-area-row" hidden><dt>출장 지역</dt><dd class="js-area"></dd></div>
+            </dl>
+          </div>
+
+          <form class="inquiry-form" id="inquiryForm" novalidate>
+            <h3>문의 내용 정리</h3>
+            <p class="form-lead">아래 항목을 작성해 두시면 상담할 때 필요한 내용을 빠짐없이 전달할 수 있습니다.</p>
+
+            <div class="field">
+              <label for="f-region">설치 지역</label>
+              <input type="text" id="f-region" name="region" placeholder="예: 순천시 해룡면" autocomplete="address-level2">
+            </div>
+            <div class="field">
+              <label for="f-size">희망 평수</label>
+              <input type="text" id="f-size" name="size" placeholder="예: 3평">
+            </div>
+            <div class="field">
+              <fieldset>
+                <legend>냉장·냉동 용도</legend>
+                <div class="radio-row">
+                  <label><input type="radio" name="usage" value="냉장"> 냉장</label>
+                  <label><input type="radio" name="usage" value="냉동"> 냉동</label>
+                  <label><input type="radio" name="usage" value="냉장·냉동 분리"> 냉장·냉동 분리</label>
+                  <label><input type="radio" name="usage" value="상담 후 결정"> 상담 후 결정</label>
+                </div>
+              </fieldset>
+            </div>
+            <div class="field">
+              <label for="f-phone">연락처</label>
+              <input type="tel" id="f-phone" name="contact" placeholder="예: 010-0000-0000" autocomplete="tel" inputmode="tel">
+            </div>
+            <div class="field">
+              <label for="f-memo">추가 요청 사항</label>
+              <textarea id="f-memo" name="memo" placeholder="보관할 품목, 설치 장소 상황, 희망 시기 등을 적어 주세요."></textarea>
+            </div>
+
+            <!-- 접수처(FORM_ENDPOINT)가 연결된 경우에만 보이는 제출 버튼 -->
+            <div class="js-form-submit" hidden>
+              <button type="submit" class="btn btn-primary btn-block">견적 문의 보내기</button>
+            </div>
+
+            <!-- 접수처가 연결되지 않은 경우: 실제 전송 없이 카페 문의로 안내 -->
+            <div class="form-pending js-form-pending">
+              <p>현재 온라인 접수는 준비 중입니다. 작성한 내용을 복사한 뒤 카페 문의 글에 붙여 넣어 주세요.</p>
+              <div class="btn-row">
+                <button type="button" class="btn btn-light btn-block js-copy">작성 내용 복사</button>
+                <a class="btn btn-primary btn-block js-cafe-link" href="#" target="_blank" rel="noopener">카페에서 문의</a>
+              </div>
+            </div>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>순천대흥냉동산업</strong></p>
+      <p>전남 저온저장고 시공 상담</p>
+      <p class="js-footer-address" hidden></p>
+      <p class="js-footer-phone" hidden></p>
+    </div>
+  </footer>
+
+  <!-- 모바일 하단 고정 문의 버튼 -->
+  <div class="mobile-cta" aria-label="빠른 문의">
+    <a class="btn btn-primary js-phone-link" href="#" hidden>전화 문의</a>
+    <a class="btn btn-light js-cafe-link" href="#" target="_blank" rel="noopener">카페에서 문의</a>
+  </div>
+
+  <script>
+    /* =========================================================
+       업체 정보 설정 — 공개 전 이 부분만 채우면 됩니다.
+       값이 비어 있으면 해당 항목은 화면에 표시되지 않습니다.
+       ========================================================= */
+    var SITE_CONFIG = {
+      // 현재 사용 중인지 확인한 전화번호 (예: "061-000-0000"). 비우면 전화 버튼이 숨겨집니다.
+      PHONE: "",
+      // 네이버 카페 문의 링크
+      CAFE_URL: "https://cafe.naver.com/mincraftkor3",
+      // 상세 주소 (확인 후 입력)
+      ADDRESS: "",
+      // 현재 출장 가능 지역 (확인 후 입력, 예: "전남 동부권")
+      SERVICE_AREA: "",
+      // 문의 폼 접수처 URL (POST로 폼 데이터를 받는 주소). 비우면 제출 버튼 대신 카페 문의가 표시됩니다.
+      FORM_ENDPOINT: ""
+    };
+
+    (function () {
+      var cfg = SITE_CONFIG;
+      function $all(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
+      function trim(v) { return (v || "").replace(/^\s+|\s+$/g, ""); }
+
+      var phone = trim(cfg.PHONE);
+      var address = trim(cfg.ADDRESS);
+      var area = trim(cfg.SERVICE_AREA);
+      var endpoint = trim(cfg.FORM_ENDPOINT);
+
+      // 카페 링크
+      $all(".js-cafe-link").forEach(function (a) { a.href = cfg.CAFE_URL; });
+
+      // 전화번호: 비어 있으면 버튼 숨김
+      if (phone) {
+        var tel = "tel:" + phone.replace(/[^0-9+]/g, "");
+        $all(".js-phone-link").forEach(function (a) { a.href = tel; a.hidden = false; });
+        $all(".js-phone-text").forEach(function (s) { s.textContent = phone; });
+        $all(".js-footer-phone").forEach(function (p) { p.textContent = "전화 " + phone; p.hidden = false; });
+      }
+
+      // 주소·출장 지역
+      if (address) {
+        document.querySelector(".js-address").textContent = address;
+        document.querySelector(".js-address-row").hidden = false;
+        $all(".js-footer-address").forEach(function (p) { p.textContent = address; p.hidden = false; });
+      }
+      if (area) {
+        document.querySelector(".js-area").textContent = area;
+        document.querySelector(".js-area-row").hidden = false;
+      }
+      if (address || area) document.querySelector(".js-contact-info").hidden = false;
+
+      // 시공 사진: data-photo 가 있으면 이미지, 없으면 준비 중 표시
+      $all(".case-photo").forEach(function (box) {
+        var src = trim(box.getAttribute("data-photo"));
+        if (src) {
+          var img = document.createElement("img");
+          img.src = src;
+          img.alt = box.getAttribute("data-alt") || "";
+          img.loading = "lazy";
+          box.appendChild(img);
+        } else {
+          box.classList.add("is-empty");
+          box.innerHTML = "<span>시공 사진 준비 중</span>";
+          box.setAttribute("aria-hidden", "true");
+        }
+      });
+
+      // 문의 폼
+      var form = document.getElementById("inquiryForm");
+      var status = document.getElementById("formStatus");
+      function setStatus(msg, type) {
+        status.textContent = msg;
+        status.className = "form-status" + (type ? " " + type : "");
+      }
+      function collect() {
+        var usage = form.querySelector('input[name="usage"]:checked');
+        return {
+          region: trim(form.elements.region.value),
+          size: trim(form.elements.size.value),
+          usage: usage ? usage.value : "",
+          contact: trim(form.elements.contact.value),
+          memo: trim(form.elements.memo.value)
+        };
+      }
+
+      if (endpoint) {
+        document.querySelector(".js-form-submit").hidden = false;
+        document.querySelector(".js-form-pending").hidden = true;
+
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var d = collect();
+          if (!d.region || !d.contact) {
+            setStatus("설치 지역과 연락처를 입력해 주세요.", "error");
+            return;
+          }
+          var btn = form.querySelector('button[type="submit"]');
+          btn.disabled = true;
+          setStatus("전송 중입니다…");
+          fetch(endpoint, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
+            .then(function (res) {
+              if (!res.ok) throw new Error("HTTP " + res.status);
+              setStatus("문의가 접수되었습니다. 확인 후 연락드리겠습니다.", "ok");
+              form.reset();
+            })
+            .catch(function () {
+              setStatus("전송에 실패했습니다. 카페 또는 전화로 문의해 주세요.", "error");
+            })
+            .then(function () { btn.disabled = false; });
+        });
+      } else {
+        // 접수처 미연결: 제출 자체를 막음 (가짜 접수 완료 메시지 없음)
+        form.addEventListener("submit", function (e) { e.preventDefault(); });
+
+        document.querySelector(".js-copy").addEventListener("click", function () {
+          var d = collect();
+          var text = [
+            "[저온저장고 견적 문의]",
+            "설치 지역: " + (d.region || "-"),
+            "희망 평수: " + (d.size || "-"),
+            "용도: " + (d.usage || "-"),
+            "연락처: " + (d.contact || "-"),
+            "추가 요청 사항: " + (d.memo || "-")
+          ].join("\n");
+
+          function done() { setStatus("작성 내용을 복사했습니다. 카페 문의 글에 붙여 넣어 주세요.", "ok"); }
+          function fallback() {
+            var ta = document.createElement("textarea");
+            ta.value = text; ta.setAttribute("readonly", "");
+            ta.style.position = "fixed"; ta.style.opacity = "0";
+            document.body.appendChild(ta); ta.select();
+            var ok = false;
+            try { ok = document.execCommand("copy"); } catch (err) {}
+            document.body.removeChild(ta);
+            if (ok) done(); else setStatus("복사하지 못했습니다. 내용을 직접 카페 글에 적어 주세요.", "error");
+          }
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(text).then(done, fallback);
+          } else {
+            fallback();
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
